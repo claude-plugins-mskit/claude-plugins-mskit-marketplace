@@ -8,7 +8,7 @@ Claude Code 插件市场，由 M&Store 维护。插件存放在各自的仓库�
 
 ```text
 /plugin marketplace add claude-plugins-mstore/claude-plugins-mstore-marketplace
-/plugin install mstore-trade@mstore-plugins
+/plugin install mstore-trade@MStore-Marketplace
 ```
 
 ## 插件
