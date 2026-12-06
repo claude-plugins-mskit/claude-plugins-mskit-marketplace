@@ -8,10 +8,11 @@
   "plugins": [
     {
       "name": "mstore-mstrade",
+      "displayName": "MStore Trade",
       "description": "Claude-plugin build of the LQHD foreign trade customer development team, migrated from lqhd-qoder v1.1.0: eight specialist subagents and nine skills covering company profiling, overseas buyer sourcing, background checks, Teyi company/contact list and CRM processing, workbench ingestion via MCP, outreach emails, bounce governance, follow-up cadence and client/regional reports.",
       "source": {
         "source": "github",
-        "repo": "claude-plugins-mstore/claude-plugins-mstore-mstrade"
+        "repo": "claude-plugins-mstore/claude-plugins-mstore-trade"
       }
     }
   ]

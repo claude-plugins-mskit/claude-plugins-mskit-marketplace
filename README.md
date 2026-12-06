@@ -15,7 +15,7 @@ Claude Code 插件市场，由 M&Store 维护。插件存放在各自的仓库�
 
 | 插件 | 仓库 |
 | :- | :- |
-| [`mstore-mstrade`](https://github.com/claude-plugins-mstore/claude-plugins-mstore-mstrade) | claude-plugins-mstore/claude-plugins-mstore-mstrade |
+| [`mstore-mstrade`](https://github.com/claude-plugins-mstore/claude-plugins-mstore-trade) | claude-plugins-mstore/claude-plugins-mstore-trade |
 
 ## 新增插件
 
