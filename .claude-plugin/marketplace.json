@@ -1,18 +1,18 @@
 {
   "name": "mstore-plugins",
-  "description": "Public Claude Code plugin marketplace maintained by M&Store: community plugins for plugin development, developer tooling and daily workflows.",
+  "description": "Public Claude Code plugin marketplace maintained by M&Store.",
   "owner": {
     "name": "M&Store",
     "url": "https://github.com/claude-plugins-mstore"
   },
   "plugins": [
     {
-      "name": "marketplace-kit",
-      "source": "./plugins/marketplace-kit",
-      "description": "Scaffold, register and validate plugins in a Claude Code plugin marketplace.",
-      "category": "developer-tools",
-      "tags": ["marketplace", "plugin-development", "scaffolding", "validation"],
-      "homepage": "https://github.com/claude-plugins-mstore/claude-plugins-mstore-marketplace/tree/main/plugins/marketplace-kit"
+      "name": "mstore-mstrade",
+      "description": "Claude-plugin build of the LQHD foreign trade customer development team, migrated from lqhd-qoder v1.1.0: eight specialist subagents and nine skills covering company profiling, overseas buyer sourcing, background checks, Teyi company/contact list and CRM processing, workbench ingestion via MCP, outreach emails, bounce governance, follow-up cadence and client/regional reports.",
+      "source": {
+        "source": "github",
+        "repo": "claude-plugins-mstore/claude-plugins-mstore-mstrade"
+      }
     }
   ]
 }
