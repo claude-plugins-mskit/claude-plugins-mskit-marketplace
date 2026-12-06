@@ -1,0 +1,14 @@
+{
+  "name": "marketplace-kit",
+  "displayName": "Marketplace Kit",
+  "version": "0.1.0",
+  "description": "Scaffold, register and validate plugins in a Claude Code plugin marketplace.",
+  "author": {
+    "name": "M&Store",
+    "url": "https://github.com/claude-plugins-mstore"
+  },
+  "homepage": "https://github.com/claude-plugins-mstore/claude-plugins-mstore-marketplace/tree/main/plugins/marketplace-kit",
+  "repository": "https://github.com/claude-plugins-mstore/claude-plugins-mstore-marketplace",
+  "license": "MIT",
+  "keywords": ["marketplace", "plugin-development", "scaffolding", "validation"]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "mstore-plugins",
+  "description": "Public Claude Code plugin marketplace maintained by M&Store: community plugins for plugin development, developer tooling and daily workflows.",
+  "owner": {
+    "name": "M&Store",
+    "url": "https://github.com/claude-plugins-mstore"
+  },
+  "plugins": [
+    {
+      "name": "marketplace-kit",
+      "source": "./plugins/marketplace-kit",
+      "description": "Scaffold, register and validate plugins in a Claude Code plugin marketplace.",
+      "category": "developer-tools",
+      "tags": ["marketplace", "plugin-development", "scaffolding", "validation"],
+      "homepage": "https://github.com/claude-plugins-mstore/claude-plugins-mstore-marketplace/tree/main/plugins/marketplace-kit"
+    }
+  ]
+}
