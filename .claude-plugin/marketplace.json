@@ -1,5 +1,5 @@
 {
-  "name": "MStore-Marketplace",
+  "name": "mskit-marketplace",
   "description": "Public Claude Code plugin marketplace maintained by M&Store.",
   "owner": {
     "name": "M&Store",
@@ -7,8 +7,8 @@
   },
   "plugins": [
     {
-      "name": "mstore-trade",
-      "displayName": "MStore Trade",
+      "name": "mskit-trade",
+      "displayName": "TradeKit",
       "description": "Claude-plugin build of the LQHD foreign trade customer development team, migrated from lqhd-qoder v1.1.0: eight specialist subagents and nine skills covering company profiling, overseas buyer sourcing, background checks, Teyi company/contact list and CRM processing, workbench ingestion via MCP, outreach emails, bounce governance, follow-up cadence and client/regional reports.",
       "source": {
         "source": "github",
@@ -16,9 +16,9 @@
       }
     },
     {
-      "name": "mstore-ima",
-      "displayName": "MStore Ima",
-      "description": "MStore Ima connector",
+      "name": "mskit-ima",
+      "displayName": "ImaKit",
+      "description": "m&store Ima connector",
       "source": {
         "source": "github",
         "repo": "claude-plugins-mstore/claude-plugins-mstore-ima"
