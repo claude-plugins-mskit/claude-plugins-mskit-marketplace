@@ -1,4 +1,4 @@
-# claude-plugins-mstore-marketplace
+# claude-plugins-mskit-marketplace
 
 Claude Code 插件市场，由 M&Store 维护。插件存放在各自的仓库中，本仓库只保存市场目录 [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json)。
 
@@ -7,15 +7,16 @@ Claude Code 插件市场，由 M&Store 维护。插件存放在各自的仓库�
 在 Claude Code 会话中执行：
 
 ```text
-/plugin marketplace add claude-plugins-mstore/claude-plugins-mstore-marketplace
-/plugin install mstore-trade@MStore-Marketplace
+/plugin marketplace add claude-plugins-mskit/claude-plugins-mskit-marketplace
+/plugin install mskit-trade@mskit-marketplace
 ```
 
 ## 插件
 
-| 插件 | 仓库 |
-| :- | :- |
-| [`mstore-trade`](https://github.com/claude-plugins-mstore/claude-plugins-mstore-trade) | claude-plugins-mstore/claude-plugins-mstore-trade |
+| 插件 | 版本 | 仓库 |
+| :- | :- | :- |
+| [`mskit-trade`](https://github.com/claude-plugins-mskit/claude-plugins-mskit-trade) | 2.0.0 | claude-plugins-mskit/claude-plugins-mskit-trade |
+| [`mskit-ima`](https://github.com/claude-plugins-mskit/claude-plugins-mskit-ima) | 1.4.1 | claude-plugins-mskit/claude-plugins-mskit-ima |
 
 ## 新增插件
 
@@ -27,7 +28,7 @@ Claude Code 插件市场，由 M&Store 维护。插件存放在各自的仓库�
   "description": "One line describing the plugin",
   "source": {
     "source": "github",
-    "repo": "claude-plugins-mstore/your-plugin"
+    "repo": "claude-plugins-mskit/your-plugin"
   }
 }
 ```

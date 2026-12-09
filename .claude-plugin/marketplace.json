@@ -1,27 +1,29 @@
 {
   "name": "mskit-marketplace",
-  "description": "Public Claude Code plugin marketplace maintained by M&Store.",
+  "description": "Public Claude Code plugin marketplace maintained by MS&Kit.",
   "owner": {
-    "name": "M&Store",
-    "url": "https://github.com/claude-plugins-mstore"
+    "name": "MS&Kit",
+    "url": "https://github.com/claude-plugins-mskit"
   },
   "plugins": [
     {
       "name": "mskit-trade",
       "displayName": "TradeKit",
-      "description": "Claude-plugin build of the LQHD foreign trade customer development team, migrated from lqhd-qoder v1.1.0: eight specialist subagents and nine skills covering company profiling, overseas buyer sourcing, background checks, Teyi company/contact list and CRM processing, workbench ingestion via MCP, outreach emails, bounce governance, follow-up cadence and client/regional reports.",
+      "description": "Claude-plugin build of the mskit foreign trade customer development team: eight specialist subagents and nine skills covering company profiling, overseas buyer sourcing, background checks, Teyi company/contact list and CRM processing, workbench ingestion via MCP, outreach emails, bounce governance, follow-up cadence and client/regional reports.",
+      "version": "2.0.0",
       "source": {
         "source": "github",
-        "repo": "claude-plugins-mstore/claude-plugins-mstore-trade"
+        "repo": "claude-plugins-mskit/claude-plugins-mskit-trade"
       }
     },
     {
       "name": "mskit-ima",
       "displayName": "ImaKit",
-      "description": "m&store Ima connector",
+      "description": "MS&Kit Ima connector",
+      "version": "1.4.1",
       "source": {
         "source": "github",
-        "repo": "claude-plugins-mstore/claude-plugins-mstore-ima"
+        "repo": "claude-plugins-mskit/claude-plugins-mskit-ima"
       }
     }
   ]
