@@ -30,7 +30,7 @@
       "name": "mskit-seedream",
       "displayName": "Seedream",
       "description": "Seedream image-generation plugin: built-in MCP server with text-to-image, image-to-image, multi-image fusion, sequential generation, layer splitting, image browsing and model-info tools, plus the mskit-seedream-image-generation skill.",
-      "version": "4.2.2",
+      "version": "4.2.3",
       "source": {
         "source": "github",
         "repo": "claude-plugins-mskit/claude-plugins-mskit-seedream"
