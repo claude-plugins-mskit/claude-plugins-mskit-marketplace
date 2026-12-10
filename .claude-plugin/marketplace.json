@@ -10,7 +10,7 @@
       "name": "mskit-trade",
       "displayName": "TradeKit",
       "description": "Claude-plugin build of the mskit foreign trade customer development team: eight specialist subagents and nine skills covering company profiling, overseas buyer sourcing, background checks, Teyi company/contact list and CRM processing, workbench ingestion via MCP, outreach emails, bounce governance, follow-up cadence and client/regional reports.",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "source": {
         "source": "github",
         "repo": "claude-plugins-mskit/claude-plugins-mskit-trade"

@@ -15,7 +15,7 @@ Claude Code 插件市场，由 M&Store 维护。插件存放在各自的仓库�
 
 | 插件 | 版本 | 仓库 |
 | :- | :- | :- |
-| [`mskit-trade`](https://github.com/claude-plugins-mskit/claude-plugins-mskit-trade) | 2.0.0 | claude-plugins-mskit/claude-plugins-mskit-trade |
+| [`mskit-trade`](https://github.com/claude-plugins-mskit/claude-plugins-mskit-trade) | 2.1.0 | claude-plugins-mskit/claude-plugins-mskit-trade |
 | [`mskit-ima`](https://github.com/claude-plugins-mskit/claude-plugins-mskit-ima) | 1.4.1 | claude-plugins-mskit/claude-plugins-mskit-ima |
 
 ## 新增插件
