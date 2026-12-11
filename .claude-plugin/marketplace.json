@@ -1,8 +1,8 @@
 {
   "name": "mskit-marketplace",
-  "description": "Public Claude Code plugin marketplace maintained by MS&Kit.",
+  "description": "Public Claude Code plugin marketplace maintained by Ms&Kit.",
   "owner": {
-    "name": "MS&Kit",
+    "name": "Ms&Kit",
     "url": "https://github.com/claude-plugins-mskit"
   },
   "plugins": [
@@ -19,7 +19,7 @@
     {
       "name": "mskit-ima",
       "displayName": "ImaKit",
-      "description": "MS&Kit Ima connector",
+      "description": "Ms&Kit Ima connector",
       "version": "1.4.2",
       "source": {
         "source": "github",

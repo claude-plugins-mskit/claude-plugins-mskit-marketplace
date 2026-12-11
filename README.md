@@ -1,6 +1,6 @@
 # claude-plugins-mskit-marketplace
 
-Claude Code 插件市场，由 M&Store 维护。插件存放在各自的仓库中，本仓库只保存市场目录 [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json)。
+Claude Code 插件市场，由 Ms&Kit 维护。插件存放在各自的仓库中，本仓库只保存市场目录 [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json)。
 
 ## 使用
 
