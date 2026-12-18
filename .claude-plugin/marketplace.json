@@ -40,7 +40,7 @@
       "name": "mskit-topease",
       "displayName": "TopeaseKit",
       "description": "Foreign-trade customer development toolkit for Topease CRM: browser-driven lead status updates, customer/HS-code pivot search, contact lookup and filling, and lead/contact list exports, with isolated worker subagents and ready-to-use export commands.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "source": {
         "source": "github",
         "repo": "claude-plugins-mskit/claude-plugins-mskit-topease"
