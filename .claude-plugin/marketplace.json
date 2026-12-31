@@ -52,9 +52,9 @@
         "repo": "claude-plugins-mskit/claude-plugins-mskit-market",
         "source": "github"
       },
-      "version": "1.0.0",
       "description": "Claude Code 市场分析插件：研究国家与区域市场、评估匹配度，并维护工作台市场画像。",
-      "name": "mskit-market"
+      "name": "mskit-market",
+      "version": "1.1.0"
     }
   ]
 }
